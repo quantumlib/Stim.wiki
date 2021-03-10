@@ -1,5 +1,3 @@
-# Stim v1.1.0 API Reference
-
 ## `stim.Circuit`
 > ```
 > A mutable stabilizer circuit.
