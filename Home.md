@@ -1,1 +1,1 @@
-[Latest API Reference](https://github.com/quantumlib/Stim/wiki/Stim-v1.2.0-API-Reference)
+[Latest API Reference](https://github.com/quantumlib/Stim/wiki/Stim-v1.3.0-API-Reference)
