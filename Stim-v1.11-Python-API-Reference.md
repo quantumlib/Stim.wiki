@@ -1,5 +1,3 @@
-# Stim v1.11 API Reference
-
 ## Index
 - [`stim.Circuit`](#stim.Circuit)
     - [`stim.Circuit.__add__`](#stim.Circuit.__add__)
