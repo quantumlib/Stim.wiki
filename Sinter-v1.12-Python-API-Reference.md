@@ -1,4 +1,4 @@
-# Sinter v1.12 API Reference
+# Sinter v1.12 Python API Reference
 
 ## Index
 - [`sinter.AnonTaskStats`](#sinter.AnonTaskStats)
